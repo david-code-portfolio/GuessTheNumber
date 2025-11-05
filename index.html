@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- details -->
+    <div class="introContainer">
+        <h1> Guess The Number</h1>
+        <p>Guess the number between 0-100. Try to guess the number in as few attempts as you can and try to get A+ rating.</p>
+    </div>
+    <!-- game -->
+    <div class="gameCntainer">
+        <h3>I think about number from 0 to 100.</h3>
+        <div id="guessInput">
+            <input type="text" id="input" inputmode="numeric">
+            <button id="guessBtn" onclick="game()">Guess</button>
+        </div>
+        <div id="outputMessage"></div>
+        <div id="grade"></div>
+        <button id="playAgain" onclick="playAgain()">Play Again</button>
+    </div>
+    <!-- footer -->
+    <h4>©Developet by David Ksendzulak 2024</h4>
+    <script src="index.js"></script>
+</body>
+</html>

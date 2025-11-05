@@ -1,0 +1,136 @@
+body{
+    background-color: black;
+    background-image: url(../images/background\ image.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif ;
+    height: fit-content;
+}
+.introContainer, .gameCntainer{
+    background-color: rgb(200, 200, 250,0.5);
+    border: 2px solid rgb(200, 200, 250, 0.75);
+    backdrop-filter: blur(25px);
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 10vh;
+    padding: 25px 25px;
+    width: fit-content;
+    color: rgb(0, 75, 100);
+    box-shadow: 0 10px 10px rgb(0, 0, 0, 0.5);
+}
+h1{
+    font-weight: 900;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0;
+    margin-bottom: 25px;
+}
+p, h3{
+    text-align: center;
+    width: clamp(250px, 75vw, 500px);
+}
+.gameCntainer{
+    margin-top: 25px;
+}
+#guessInput{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#input{
+    background-color: rgb(250, 250, 250, 0.25);
+    border: rgb(200, 200, 250) solid 1px;
+    border-radius: 5px;
+    padding: 5px;
+    width: 7rem;
+    height: 2.25rem;
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 25px 0px;
+}
+#input:focus{
+    outline: none;
+    color: rgb(0, 75, 100);
+}
+#guessBtn{
+    background-color: rgb(200, 200, 250, 0.5);
+    border: none;
+    padding: 15px 30px;
+    box-shadow: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    color: rgb(0, 75, 100);
+    cursor: pointer;
+    border: 1px solid rgb(200, 200, 250);
+    transition-property: background-color;
+    transition-duration: 0.3s;
+}
+#guessBtn:hover{
+    background-color: rgb(200, 200, 250);
+}
+#guessBtn:active{
+    background-color: rgb(255, 255, 255);
+}
+#outputMessage, #grade{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-align: center;
+    margin: 50px 0px;
+    color: rgb(0, 75, 100);
+    width: clamp(100px, 75vw, 500px);
+}
+#grade{
+    font-size: 5rem;
+    color: rgb(225, 250, 0);
+    animation-name: gradeAnimation;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+@keyframes gradeAnimation {
+    0%{
+        text-shadow: 0px 0px 10px rgb(225, 250, 0, 0.5), 0px 0px 15px rgb(225, 250, 0, 0.5);
+    }
+    50%{
+        text-shadow: 0px 0px 10px rgb(225, 250, 0), 0px 0px 15px rgb(225, 250, 0);
+    }
+    100%{
+        text-shadow: 0px 0px 10px rgb(225, 250, 0, 0.5), 0px 0px 15px rgb(225, 250, 0, 0.5);
+    }
+}
+#playAgain{
+    border: 1px solid rgb(200, 200, 250);
+    background-color: rgb(200, 200, 250, 0.5);
+    color: rgb(0, 75, 100);
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition-property: background-color;
+    transition-duration: 0.3s;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+#playAgain:hover{
+    background-color: rgb(200, 200, 250);
+}
+#playAgain:active{
+    background-color: rgb(255, 255, 255);
+}
+h4{
+    font-size: 0.75rem;
+    color: rgb(200, 200, 250);
+    font-weight: 500;
+    text-align: center;
+    margin-top: 5vh;
+}
